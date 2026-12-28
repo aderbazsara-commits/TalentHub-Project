@@ -1,6 +1,9 @@
 # TalentHub
 Plateforme de recrutement multi-entreprises : offres, candidatures, pipeline, évaluations, entretiens, tests et promesses d’embauche.
 
+## 🎥 Project Demo
+https://github.com/user-attachments/assets/75465274-ae15-4ab4-9f21-fd7264975bab
+
 ## Technologies
 Spring Boot 3.5 (Java 21 ou plus, Spring Security, JWT, JPA et JdbcTemplate), React 18 + TypeScript (Vite), PostgreSQL 15, Docker Compose, Mailpit.
 
