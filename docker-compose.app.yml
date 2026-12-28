@@ -1,0 +1,17 @@
+services:
+  backend:
+    build: ./backend
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:postgresql://db:5432/talenthub
+      SPRING_MAIL_HOST: mail
+      FILE_KEY: ${FILE_KEY:?Définir FILE_KEY}
+      JWT_SECRET: ${JWT_SECRET:?Définir JWT_SECRET (32 caractères ou plus)}
+    volumes: ["uploads:/data/uploads"]
+    depends_on: [db, mail]
+    restart: on-failure
+  web:
+    build: ./web
+    ports: ["127.0.0.1:5173:80"]
+    depends_on: [backend]
+volumes:
+  uploads:
